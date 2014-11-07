@@ -1,21 +1,40 @@
-## Overview & Key
+## Overview
 This page provides basic design guidelines for `pyglui`. The design guidelines will be explained through a series of diagrams. Refer to the following color key for commonly used pixel dimensions. 
 
-![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui-design-guide_07.png) 
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_09.png) 
 
 ## Menus
 Menus can contain any number of elements. Elements can be ui elements, like buttons, sliders, switches, etc or even other menus that have their own elements (sub-menus). Each additional sub-menu is indented by the spacing of the menu padding. 
 
-For example, a top level menu that we will call *Menu 0*, is configured to be used with a sidebar control. The three vertical lines for a sidebar configured menu or horizontal lines for top-bar configured menu can be used to expand, collapse, resize, or move menus. Menus are padded as follows:
+For example, a top level menu that we will call *Menu 0*, is configured with a header located at its left hand side. Menus headers can be located at the: top, bottom, left, or right hand side of the menu. Alternatively the menu header can be hidden. Three vertical or horizontal lines are used as the 'handle' of the menu which can control the menu behavior to: collapse, resize, or move menus. 
+
+Each menu follows the same set of simple design layout rules, defined by padding:
   - `10 px` on the left, top, and right
   - `20 px` on the bottom
 
-![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui-design-guide_03.png)
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
 
-ui elements or menus can be added to the element space within each menu. 
+ui elements or menus can be added to the element space within each menu. Take note of the indentation level, that increases for each nested menu (or 'sub-menu').  
 
-![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui-design-guide_04.png)
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png)
 
 
 ## Elements 
-Text to come in next commit. 
+In our example, sub-menus created within *Menu 0* are configured with a header at the top. 
+
+Each ui element is contained within it's parent menu's boundary plus padding. Each ui element has its own `outline` that spans across the maximum width of the parent menu. Within each element we have defined a `field`. All user interactions and labels are placed within the `field`. 
+
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_05.png)
+
+### Element Dimensions
+Design constraints of the elements and buttons are further defined in the below diagram. Adequate spacing between text and user input/interaction elements. 
+
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_06.png)
+
+## Demo
+An example of the menu with the above design constraints can be demonstrated as follows:
+
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_mockup.png)
+
+
+
