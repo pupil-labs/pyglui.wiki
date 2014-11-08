@@ -9,7 +9,7 @@ Menus can contain any number of elements. Elements can be ui elements, like butt
 For example, a top level menu that we will call *Menu 0*, is configured with a header located at its left hand side. Menus headers can be located at the: top, bottom, left, or right hand side of the menu. Alternatively the menu header can be hidden. Three vertical or horizontal lines are used as the 'handle' of the menu which can control the menu behavior to: collapse, resize, or move menus. 
 
 Each menu follows the same set of simple design layout rules, defined by padding:
-  - `10 px` on the left, top, and right
+  - `10 px` on the left and right
   - `20 px` on the bottom
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
@@ -31,7 +31,7 @@ Design constraints of the elements and buttons are further defined in the below 
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_06.png)
 
-## Demo
+## Mockup Example
 An example of the menu with the above design constraints can be demonstrated as follows:
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_mockup.png)
