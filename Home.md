@@ -5,7 +5,7 @@ We started this project out of necessity. We were searching for a lightweight an
 This project under active development - please see the issues to see what we're working on daily.
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/demo_screenshot_20141107.png)
-Demo screenshot as of 2014-11-07
+Demo screenshot as of *2014-11-07*
 
 Some notes:
   - Similar to [AntTweakBar (ATB)](http://anttweakbar.sourceforge.net/doc/) but truly Python compatible - this means no need for ctyped variables.
