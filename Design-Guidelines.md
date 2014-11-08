@@ -14,7 +14,7 @@ Each menu follows the same set of simple design layout rules, defined by padding
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
 
-ui elements or menus can be added to the element space within each menu. Take note of the indentation level, that increases for each nested menu (or 'sub-menu').  
+UI elements, or menus can be added to the element space within each menu. Take note of the indentation level, that increases for each nested menu (or 'sub-menu').  
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png)
 
@@ -22,7 +22,9 @@ ui elements or menus can be added to the element space within each menu. Take no
 ## Elements 
 In our example, sub-menus created within *Menu 0* are configured with a header at the top. 
 
-Each ui element is contained within it's parent menu's boundary plus padding. Each ui element has its own `outline` that spans across the maximum width of the parent menu. Within each element we have defined a `field`. All user interactions and labels are placed within the `field`. 
+Each UI element is contained within it's parent menu's boundary plus padding. Each UI element has its own `outline` that spans across the maximum width of the parent menu. 
+
+Within each element we have defined a `field`. All labels and user interaction or input items are placed within the `field`. 
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_05.png)
 
@@ -31,8 +33,10 @@ Design constraints of the elements and buttons are further defined in the below 
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_06.png)
 
-## Mockup Example
-An example of the menu with the above design constraints can be demonstrated as follows:
+## Mockup 
+Below are two images of a sidebar menu mockup. The first image showing the design constraints drawn as wireframe and the second as a mockup that would be seen by the user.  
+
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_blueprint.png)
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_mockup.png)
 
