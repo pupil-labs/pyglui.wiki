@@ -14,8 +14,12 @@ Each menu follows the same set of simple design layout rules, defined by padding
 
 <table>
 <tr>
-  <td style="border:'';"><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
-  <td style="border:'';"><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
+  <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
+  <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
+</tr>
+<tr>
+ <td>Sidebar menu. Handle on top left. Element area shown in white</td>
+ <td>Element area of the sidebar menu populated with elements and sub-menus.</td>  
 </tr>
 </table>
 
@@ -41,6 +45,5 @@ Below are two images of a sidebar menu mockup. The first image showing the desig
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_blueprint.png)
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/world-ui-02_mockup.png)
-
 
 
