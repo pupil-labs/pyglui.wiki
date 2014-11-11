@@ -12,10 +12,10 @@ Each menu follows the same set of simple design layout rules, defined by padding
   - `10 px` on the left and right
   - `20 px` on the bottom
 
-<table style="border:'';">
+<table>
 <tr>
-  <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
-  <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
+  <td style="border:'';"><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
+  <td style="border:'';"><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
 </tr>
 </table>
 
