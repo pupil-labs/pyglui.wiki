@@ -12,12 +12,17 @@ Each menu follows the same set of simple design layout rules, defined by padding
   - `10 px` on the left and right
   - `20 px` on the bottom
 
-![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
+<table>
+<tr>
+  <td><img width="100" src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
+https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
+  <td><img width="100" src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
+</tr>
+<tr>
+</tr>
+</table>
 
 UI elements, or menus can be added to the element space within each menu. Take note of the indentation level, that increases for each nested menu (or 'sub-menu').  
-
-![](https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png)
-
 
 ## Elements 
 In our example, sub-menus created within *Menu 0* are configured with a header at the top. 
