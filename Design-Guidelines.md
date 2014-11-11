@@ -14,13 +14,8 @@ Each menu follows the same set of simple design layout rules, defined by padding
 
 <table>
 <tr>
-  <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
+  <td><img width="100%"src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
   <td><img src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
-</tr>
-<tr>
- <td>Sidebar menu. Handle on top left. Element area shown in white</td>
- <td>Element area of the sidebar menu populated with elements and sub-menus.</td>  
-</tr>
 </table>
 
 UI elements, or menus can be added to the element space within each menu. Take note of the indentation level, that increases for each nested menu (or 'sub-menu').  
