@@ -14,11 +14,8 @@ Each menu follows the same set of simple design layout rules, defined by padding
 
 <table>
 <tr>
-  <td><img width="100" src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
-https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png)
-  <td><img width="100" src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
-</tr>
-<tr>
+  <td><src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_03.png"/></td>
+  <td><src="https://raw.github.com/wiki/pupil-labs/pyglui/media/pyglui_design_guidelines_04.png"/></td>
 </tr>
 </table>
 
