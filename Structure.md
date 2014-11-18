@@ -49,6 +49,7 @@ The parent child relationship is made by calling the FitBox `compute` method - `
  
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/fitbox_diagrams/pyglui_fitbox_diagrams-08.png)
 
+![](https://raw.github.com/wiki/pupil-labs/pyglui/media/fitbox_diagrams/pyglui_fitbox_diagrams-09.png)
      
   
 
