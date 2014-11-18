@@ -18,7 +18,7 @@ The `FitBox` is the key building block...or box...of pyglui. It is used in almos
 ### Position and Size Vectors
 The `position` and `size` vectors of the FitBox class define the rules for how it fits into its parent context. `design_org` and `design_size` are attributes of the FitBox class that store the design position and size rules of each FitBox. 
 
-The actual pixel position and pixel size (`org` and `size` respectively) of a FitBox relative to its parent context are computed when the `compute()` method is called - this is discussed in [Nesting](#Nesting).   
+The actual pixel position and pixel size (`org` and `size` respectively) of a FitBox relative to its parent context are computed when the `compute()` method is called - this is discussed in [Nesting](#nesting).   
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/fitbox_diagrams/pyglui_fitbox_diagrams-01.png)
 Diagram of a `glfw` window with the origin (0,0) at the top left hand corner. In this example, the boundaries of the window diagram are considered the context. A positive `position` vector (x,y) defines the top left corner position of the box. A positive `size` defines the width and height of the box from the position vector. 
@@ -48,9 +48,10 @@ In the above example, we used the term 'parent' to determine the relationship be
 The parent child relationship is made by calling the FitBox `compute` method - `child.compute(parent)` - the design rules of the child FitBox are translated and fitted into the parent's context, resulting in the `org` (position) and `size` in pixel space.   
  
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/fitbox_diagrams/pyglui_fitbox_diagrams-08.png)
+In this example the design rules for position and size (`design_org` and `design_size`) are specified. After calling `child.compute.parent` the design rules are applied and the child FitBox becomes related to the parent context and the `org` and `size` describe it's position within the global context. Take note of negative size of design_size. 
 
 ![](https://raw.github.com/wiki/pupil-labs/pyglui/media/fitbox_diagrams/pyglui_fitbox_diagrams-09.png)
-     
+In this example the design rules for position and size (`design_org` and `design_size`) are specified. After calling `child.compute.parent` the design rules are applied and the child FitBox becomes related to the parent context and the `org` and `size` describe it's position within the global context. Note the negative `x` value of design_org and negative `height` or `y` value of design_size. This child FitBox would be clamped to the right hand side of the parent FitBox and 50 pixels from the bottom and 190 pixels from the right hand boundary of the parent FitBox.          
   
 
  
